@@ -13,6 +13,7 @@ import com.fernandocejas.android10.sample.app.R;
 public class MainActivity extends BaseActivity {
 
   @Bind(R.id.btn_LoadData) Button btn_LoadData;
+  @Bind(R.id.btn_PlaySpaceInvaders) Button btn_PlaySpaceInvaders;
 
   @Override
   protected void onCreate(Bundle savedInstanceState) {
@@ -27,5 +28,13 @@ public class MainActivity extends BaseActivity {
   @OnClick(R.id.btn_LoadData)
   void navigateToUserList() {
     this.navigator.navigateToUserList(this);
+  }
+
+  /**
+   * Goes to the Space Invaders game screen.
+   */
+  @OnClick(R.id.btn_PlaySpaceInvaders)
+  void navigateToSpaceInvaders() {
+    this.navigator.navigateToSpaceInvaders(this);
   }
 }

@@ -4,6 +4,7 @@
 
   <uses-permission android:name="android.permission.INTERNET" />
   <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.VIBRATE" />
 
   <application
       android:allowBackup="true"
@@ -29,6 +30,14 @@
     <activity
         android:name=".users.UserDetailsActivity"
         android:label="@string/activity_title_user_details">
+    </activity>
+
+    <activity
+        android:name=".spaceinvaders.SpaceInvadersActivity"
+        android:label="@string/activity_title_space_invaders"
+        android:theme="@style/AppTheme.Game"
+        android:screenOrientation="portrait"
+        android:configChanges="orientation|keyboardHidden|screenSize">
     </activity>
   </application>
 

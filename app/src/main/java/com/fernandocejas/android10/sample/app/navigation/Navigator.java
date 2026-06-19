@@ -17,6 +17,7 @@ package com.fernandocejas.android10.sample.app.navigation;
 
 import android.content.Context;
 import android.content.Intent;
+import com.fernandocejas.android10.sample.app.spaceinvaders.SpaceInvadersActivity;
 import com.fernandocejas.android10.sample.app.users.UserDetailsActivity;
 import com.fernandocejas.android10.sample.app.users.UserListActivity;
 import javax.inject.Inject;
@@ -53,6 +54,18 @@ public class Navigator {
   public void navigateToUserDetails(Context context, int userId) {
     if (context != null) {
       Intent intentToLaunch = UserDetailsActivity.getCallingIntent(context, userId);
+      context.startActivity(intentToLaunch);
+    }
+  }
+
+  /**
+   * Goes to the Space Invaders game screen.
+   *
+   * @param context A Context needed to open the destiny activity.
+   */
+  public void navigateToSpaceInvaders(Context context) {
+    if (context != null) {
+      Intent intentToLaunch = SpaceInvadersActivity.getCallingIntent(context);
       context.startActivity(intentToLaunch);
     }
   }
